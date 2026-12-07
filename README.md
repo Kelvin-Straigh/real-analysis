@@ -13,8 +13,7 @@ I am building the mathematical foundations for doctoral study in mathematical fi
 More lectures will be added as I progress.
 
 ## Format
-
-Proofs are written in LaTeX. Each folder contains the `.tex` source and a compiled `.pdf`.
+Proofs are written in markdown.
 
 ## Next steps
 
