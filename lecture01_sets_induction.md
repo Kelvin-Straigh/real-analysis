@@ -19,7 +19,7 @@ To be in A ∪ B, x must be in A or in B. Since x is in neither, x ∉ A ∪ B.
 So x ∈ (A ∪ B)ᶜ.
 Since x was arbitrary, Aᶜ ∩ Bᶜ ⊆ (A ∪ B)ᶜ.
 
-Since each side is a subset of the other, (A ∪ B)ᶜ = Aᶜ ∩ Bᶜ. ∎
+Since each side is a subset of the other, (A ∪ B)ᶜ = Aᶜ ∩ Bᶜ. 
 
 
 ## Result 2: Distributive law
@@ -40,4 +40,25 @@ Case 1: x ∈ A ∩ B. Then x ∈ A and x ∈ B, so x ∈ B ∪ C.
 Case 2: x ∈ A ∩ C. Then x ∈ A and x ∈ C, so x ∈ B ∪ C.
 In both cases, x ∈ A and x ∈ B ∪ C, so x ∈ A ∩ (B ∪ C). Since x was arbitrary, (A ∩ B) ∪ (A ∩ C) ⊆ A ∩ (B ∪ C).
 
-Since each side is a subset of the other, A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C). ∎
+Since each side is a subset of the other, A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C). 
+
+## Result 3: Bernoulli's inequality
+
+**Statement.** If c ≥ −1, then for every natural number n, (1 + c)ⁿ ≥ 1 + nc.
+
+**Strategy.** Induction on n.
+
+**Proof.**
+
+Base case (n = 1): (1 + c)¹ = 1 + c = 1 + 1·c, so (1 + c)¹ ≥ 1 + 1·c holds, with equality.
+
+Inductive step: assume (1 + c)ᵐ ≥ 1 + mc for some natural number m.
+Since c ≥ −1, we have 1 + c ≥ 0, so multiplying both sides by (1 + c) keeps the direction of the inequality:
+(1 + c)ᵐ⁺¹ = (1 + c)(1 + c)ᵐ ≥ (1 + c)(1 + mc).
+Expanding the right side:
+(1 + c)(1 + mc) = 1 + mc + c + mc² = 1 + (m + 1)c + mc².
+Since m ≥ 1 and c² ≥ 0, we have mc² ≥ 0, so
+1 + (m + 1)c + mc² ≥ 1 + (m + 1)c.
+Therefore (1 + c)ᵐ⁺¹ ≥ 1 + (m + 1)c, so the statement holds for m + 1.
+
+By induction, (1 + c)ⁿ ≥ 1 + nc for every natural number n. 
